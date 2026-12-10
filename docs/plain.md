@@ -1,6 +1,8 @@
-[AI Workflows Chrome Extension](/chrome-workflows-extension/)
+[AI Workflows](/chrome-workflows-extension/)
 
-# AI Workflows Chrome Extension Documentation
+# AI Workflows
+
+Documentation for AI Workflows.
 
 ## Contents
 
@@ -14,15 +16,15 @@
 
 ## Overview
 
-The Chrome Workflows Extension allows you to automate repetitive tasks within your browser by creating workflows composed of various steps. These workflows can interact with web pages, LLMs, APIs, and popular services like Google Workspace, Microsoft Office, Slack, and more.
+AI Workflows helps you automate repetitive tasks in your browser by creating workflows composed of configurable steps. Workflows can interact with web pages, LLMs, APIs, and integrations such as Google Workspace, Microsoft Office, Slack, and more.
 
 ## What is a Workflow
 
-A workflow is a sequence of steps that automate tasks within the Chrome Workflows Extension. Each step performs a specific action, such as updating fields or clicking elements in the current tab, making an API or LLM request, updating a Google Doc or sending an email. Workflows allow you to streamline repetitive tasks and integrate various services seamlessly.
+A workflow is a sequence of steps that automates tasks using AI Workflows. Each step performs a specific action, such as updating fields or clicking elements in the current tab, making an API or LLM request, updating a Google Doc or sending an email. Workflows allow you to streamline repetitive tasks and integrate various services seamlessly.
 
 ## Get Started
 
-To get started with the AI Workflows Chrome Extension:
+To get started with AI Workflows:
 
 1.  Install the extension from the Chrome Web Store.
 2.  Click on the extension icon in the Chrome toolbar to open the extension sidebar.

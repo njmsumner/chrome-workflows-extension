@@ -1,7 +1,8 @@
 <p>Page: <a href="/">/</a><br>
-Title: AI Workflows Chrome Extension</p>
-<p><a href="/chrome-workflows-extension/">AI Workflows Chrome Extension</a></p>
-<h1>AI Workflows Chrome Extension Documentation</h1>
+Title: AI Workflows</p>
+<p><a href="/chrome-workflows-extension/">AI Workflows</a></p>
+<h1>AI Workflows</h1>
+<p>Documentation for AI Workflows.</p>
 <h2>Contents</h2>
 <ul>
 <li><a href="#overview">Overview</a></li>
@@ -13,11 +14,11 @@ Title: AI Workflows Chrome Extension</p>
 <li><a href="create">Create a new Workflow</a></li>
 </ul>
 <h2>Overview</h2>
-<p>The Chrome Workflows Extension allows you to automate repetitive tasks within your browser by creating workflows composed of various steps. These workflows can interact with web pages, LLMs, APIs, and popular services like Google Workspace, Microsoft Office, Slack, and more.</p>
+<p>AI Workflows helps you automate repetitive tasks in your browser by creating workflows composed of configurable steps. Workflows can interact with web pages, LLMs, APIs, and integrations such as Google Workspace, Microsoft Office, Slack, and more.</p>
 <h2>What is a Workflow</h2>
-<p>A workflow is a sequence of steps that automate tasks within the Chrome Workflows Extension. Each step performs a specific action, such as updating fields or clicking elements in the current tab, making an API or LLM request, updating a Google Doc or sending an email. Workflows allow you to streamline repetitive tasks and integrate various services seamlessly.</p>
+<p>A workflow is a sequence of steps that automates tasks using AI Workflows. Each step performs a specific action, such as updating fields or clicking elements in the current tab, making an API or LLM request, updating a Google Doc or sending an email. Workflows allow you to streamline repetitive tasks and integrate various services seamlessly.</p>
 <h2>Get Started</h2>
-<p>To get started with the AI Workflows Chrome Extension:</p>
+<p>To get started with AI Workflows:</p>
 <ol>
 <li>Install the extension from the Chrome Web Store.</li>
 <li>Click on the extension icon in the Chrome toolbar to open the extension sidebar.</li>
@@ -80,8 +81,8 @@ Title: AI Workflows Chrome Extension</p>
 </ul>
 <hr>
 <p>Page: <a href="/integrations">/integrations</a><br>
-Title: AI Workflows Chrome Extension</p>
-<p><a href="/chrome-workflows-extension/">AI Workflows Chrome Extension</a></p>
+Title: AI Workflows</p>
+<p><a href="/chrome-workflows-extension/">AI Workflows</a></p>
 <h1>Integration Steps</h1>
 <p>The integrations listed below are built-in to the extension and have their own UI for editing steps.</p>
 <p><strong><a href="../plugins/api">API/Webhook</a></strong></p>
@@ -804,6 +805,59 @@ Title: AI Workflows Chrome Extension</p>
   }
 }
 </code></pre>
+<hr>
+<hr>
+<h2>layout: base.njk title: Privacy Policy | AI Workflows description: How AI Workflows accesses, stores, uses, and shares data. permalink: privacy/index.html</h2>
+<h1>Privacy Policy</h1>
+<ul>
+<li><strong>Product:</strong> AI Workflows</li>
+<li><strong>Publisher:</strong> Nick Sumner</li>
+<li><strong>Effective date:</strong> 30/11/2026</li>
+<li><strong>Privacy contact:</strong> <a href="https://nicksumner.atlassian.net/servicedesk/customer/portal/1">Support Portal</a></li>
+</ul>
+<p>AI Workflows lets you create and run browser workflows that can read or interact with webpages and connect to services you choose. This policy explains what information the extension may access, where it is stored, and when it is sent to another service.</p>
+<h2>At a glance</h2>
+<ul>
+<li>Workflows, settings, global variables, saved content clips, and Microsoft sign-in tokens are stored in Chrome's local extension storage on your device.</li>
+<li>A workflow can access information from the active webpage when its steps or AI context ask for it. A configured page-load, time, or interval trigger can run that workflow automatically.</li>
+<li>Information is sent to an AI provider, integration, or API endpoint only when a workflow or feature you configure uses that service.</li>
+<li>AI Workflows does not operate a publisher-controlled backend that stores your workflows or webpage content. The extension does not send a copy of that content to the publisher by default.</li>
+</ul>
+<h2>Information the extension may access</h2>
+<p>The information involved depends on the workflow you create and run. It may include:</p>
+<ul>
+<li><strong>Webpage information:</strong> the active tab's URL and title; selected text; page text or HTML; headings, links, buttons, and form fields; and text or attributes from an element you select. A workflow can also use values from page fields if you configure it to extract them.</li>
+<li><strong>Workflow information:</strong> workflow names, steps, prompts, user-provided inputs, and the outputs passed between steps.</li>
+<li><strong>Settings and credentials:</strong> preferences and global variables you save, which may include AI provider API keys, custom API headers, webhook addresses, or other credentials.</li>
+<li><strong>Saved clips:</strong> if you use the content viewer's save/append feature, the extension stores the clip text with its source URL, page title, and timestamp.</li>
+<li><strong>Authentication information:</strong> if you choose Google integrations, Chrome's identity service is used to authorize the Google account you select. Microsoft integrations use Microsoft sign-in; the extension stores a Microsoft token cache in Chrome's local extension storage.</li>
+</ul>
+<p>A webpage or workflow may contain personal or sensitive information. Review the page and workflow before running it, and do not include information you do not want processed by a configured service.</p>
+<h2>How information is used</h2>
+<p>The extension uses information to perform the actions you configure, such as extracting page content, filling or interacting with page elements, generating or running workflows, saving a clip, or using a connected service. Information you choose as context for AI workflow generation or an AI step may be sent to the AI provider configured in Settings or in that workflow.</p>
+<p>Workflows can be configured to run when a page loads, at a specific time, or at an interval. If you enable one of these triggers, the workflow may access and send the information required by its steps when the trigger runs, without you starting that run manually.</p>
+<h2>When information is shared</h2>
+<p>AI Workflows does not sell your information. The extension does not use a publisher-operated advertising or analytics service to collect workflow content or webpage data. Information leaves your browser only when required by a feature or workflow you configure, including these cases:</p>
+<ul>
+<li><strong>AI providers:</strong> prompts, page context, and workflow data you provide to an AI step or AI workflow generator are sent to the provider endpoint you select. Built-in provider options include OpenAI, Google Gemini, Azure OpenAI, OpenRouter, Ollama, Groq, Together AI, Fireworks AI, DeepInfra, Cerebras, Mistral, DeepSeek, xAI, Perplexity, SambaNova, Cohere, and Hugging Face. You can also configure a custom compatible endpoint.</li>
+<li><strong>Google services:</strong> when you use Google integrations, the requested data is sent to Google to perform the action you selected, such as reading or updating a Google Doc or Sheet, or sending or saving a Gmail message.</li>
+<li><strong>Microsoft services:</strong> when you use Microsoft integrations, the requested data is sent to Microsoft Graph to perform the action you selected, such as using Outlook, Excel, Word, or Teams.</li>
+<li><strong>Other integrations and endpoints:</strong> a workflow may send or retrieve data through integrations such as Airtable, Confluence, HubSpot, Jira, Notion, Slack, or Trello, or through an API/Webhook endpoint you enter. Those endpoints may be operated by any service you choose.</li>
+</ul>
+<p>Each service receives the information needed for the specific action and processes it under its own privacy policy, terms, and retention practices. Review the recipient's terms before connecting it. If a workflow sends data from one service to another—for example, passing extracted page or Google data to an AI provider—that transfer happens as part of the workflow you configure.</p>
+<h3>Google user data</h3>
+<p>Google user data is used to provide the Google features you request. AI Workflows does not sell Google user data, use it for advertising, or use it to train generalized AI or machine-learning models. If you configure a workflow to pass Google data to another service, that service receives the data to perform the workflow action you selected. AI Workflows' access to and use of Google user data is subject to Google's <a href="https://developers.google.com/terms/api-services-user-data-policy">API Services User Data Policy, including its Limited Use requirements</a>.[1]</p>
+<h2>Storage and retention</h2>
+<p>The extension stores workflows, settings, global variables, the Microsoft token cache, and saved content clips in Chrome's local extension storage. This storage is associated with your browser profile; the publisher does not receive a server-side copy through the extension. The extension does not add a separate encryption layer to values saved in Chrome's extension storage, so protect your device and Chrome profile and avoid saving credentials you do not need.</p>
+<p>You can delete workflows, global variables, or saved clips using the relevant extension controls. You can also clear the extension's stored data through Chrome. Google and Microsoft authentication can be revoked through the relevant provider's account settings. Data sent to an AI provider, integration, or custom endpoint is subject to that recipient's retention and deletion practices; the publisher cannot delete data held by those services on your behalf.</p>
+<h2>Network security</h2>
+<p>Built-in service integrations use their configured provider endpoints. The API/Webhook step accepts both <code>https://</code> and <code>http://</code> addresses. Use HTTPS for external endpoints, especially when sending personal information or credentials; HTTP does not provide the same protection for data in transit.</p>
+<h2>Changes to this policy</h2>
+<p>If the extension's data practices change, this page will be updated. The effective date above should be changed when a revised policy takes effect. If a change adds a new use of Google user data, users will be informed and asked to consent before that new use begins.[1]</p>
+<h2>Contact</h2>
+<p>For privacy questions or requests, contact <strong>Nick Sumner</strong> at <a href="https://nicksumner.atlassian.net/servicedesk/customer/portal/1">Support Portal</a>.</p>
+<h2>Sources</h2>
+<p>[1] https://developers.google.com/terms/api-services-user-data-policy — Google API Services User Data Policy</p>
 <hr>
 <h1>Settings</h1>
 <p>Use Settings to choose your default AI service, adjust the sidebar, and manage reusable values for your workflows.</p>

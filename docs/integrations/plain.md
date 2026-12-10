@@ -1,4 +1,4 @@
-[AI Workflows Chrome Extension](/chrome-workflows-extension/)
+[AI Workflows](/chrome-workflows-extension/)
 
 # Integration Steps
 
