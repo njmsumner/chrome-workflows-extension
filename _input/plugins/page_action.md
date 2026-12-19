@@ -42,3 +42,15 @@ Select an action from the **Action** menu:
 3. If the form shows **Value Template**, enter the text, web address, delay, or key required by that action. You can include results from earlier workflow steps.
 
 When you use **Append Content**, choose **View Content** to open the saved clippings.
+
+## Example: automate a website sign-in
+
+The built-in **Automated Website Login** workflow demonstrates a sequence of page actions. Adapt the selectors to the website's actual form:
+
+1. **Navigate to URL** — open the sign-in page.
+2. **Wait for Selector** — wait for the username field, such as `#username`.
+3. **Update Multiple Fields** — fill the username and password fields. For example, use `{{globals.login_username}}` and `{{globals.login_password}}` as the values for `#username` and `#password`.
+4. **Click Element** — select the submit button, such as `button[type="submit"]`.
+5. **Wait for Selector** — wait for an element that appears after sign-in, such as `#dashboard`.
+
+Save reusable values in **Settings → Global Variables** to avoid placing credentials directly in workflow step text. **Global Variables are stored in Chrome local storage; they are not an encrypted password vault.** Only store credentials there if you accept that storage risk. Website forms differ, and some sign-in flows require additional steps such as multi-factor authentication or a CAPTCHA.

@@ -32,4 +32,4 @@ To get started with AI Workflows:
 1. Install the extension from the Chrome Web Store.
 2. Click on the extension icon in the Chrome toolbar to open the extension sidebar.
 3. A default workflow will be displayed, and you can start configuring it according to your needs.
-4. You can use sample Workflow templates by clicking 'Create' in the top menu.
+4. To use a sample workflow, select **Workflows**, then **New**. Choose a template and select **Use Sample**.

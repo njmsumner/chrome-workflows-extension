@@ -23,7 +23,7 @@ Title: AI Workflows</p>
 <li>Install the extension from the Chrome Web Store.</li>
 <li>Click on the extension icon in the Chrome toolbar to open the extension sidebar.</li>
 <li>A default workflow will be displayed, and you can start configuring it according to your needs.</li>
-<li>You can use sample Workflow templates by clicking 'Create' in the top menu.</li>
+<li>To use a sample workflow, select <strong>Workflows</strong>, then <strong>New</strong>. Choose a template and select <strong>Use Sample</strong>.</li>
 </ol>
 <hr>
 <h1>Create a workflow</h1>
@@ -603,6 +603,16 @@ Title: AI Workflows</p>
 <li>If the form shows <strong>Value Template</strong>, enter the text, web address, delay, or key required by that action. You can include results from earlier workflow steps.</li>
 </ol>
 <p>When you use <strong>Append Content</strong>, choose <strong>View Content</strong> to open the saved clippings.</p>
+<h2>Example: automate a website sign-in</h2>
+<p>The built-in <strong>Automated Website Login</strong> workflow demonstrates a sequence of page actions. Adapt the selectors to the website's actual form:</p>
+<ol>
+<li><strong>Navigate to URL</strong> — open the sign-in page.</li>
+<li><strong>Wait for Selector</strong> — wait for the username field, such as <code>#username</code>.</li>
+<li><strong>Update Multiple Fields</strong> — fill the username and password fields. For example, use <code>{{globals.login_username}}</code> and <code>{{globals.login_password}}</code> as the values for <code>#username</code> and <code>#password</code>.</li>
+<li><strong>Click Element</strong> — select the submit button, such as <code>button[type=&quot;submit&quot;]</code>.</li>
+<li><strong>Wait for Selector</strong> — wait for an element that appears after sign-in, such as <code>#dashboard</code>.</li>
+</ol>
+<p>Save reusable values in <strong>Settings → Global Variables</strong> to avoid placing credentials directly in workflow step text. <strong>Global Variables are stored in Chrome local storage; they are not an encrypted password vault.</strong> Only store credentials there if you accept that storage risk. Website forms differ, and some sign-in flows require additional steps such as multi-factor authentication or a CAPTCHA.</p>
 <hr>
 <h1>Run Workflow (<code>runWorkflow</code>)</h1>
 <p>Run another saved workflow as a step in the current workflow. The selected workflow receives the current state, and its results are merged back into the current workflow. Workflows can be nested up to three levels.</p>
