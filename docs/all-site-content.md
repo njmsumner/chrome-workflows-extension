@@ -1122,7 +1122,7 @@ These settings power the extension's AI helper features. Workflow AI steps can a
 
 ## Global Variables
 
-Use this tab to save values you reuse in workflows, such as API keys, webhook addresses, and document IDs. You can add, edit, or delete saved values. Values are hidden when displayed to help protect them from being seen on screen.
+Use this tab to save values you reuse in workflows, such as API keys, webhook addresses, and document IDs. You can add, edit, or delete saved values. Deleting a value asks you to confirm before it is removed. Values are hidden when displayed to help protect them from being seen on screen.
 
 <img src="../img/Settings Global.png" alt="Settings - Global Variables" />
 
