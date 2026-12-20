@@ -85,7 +85,7 @@ Choose a sample from the list, then select **Use Sample**. The workflow opens so
 
 1. Open the webpage where you want the workflow to run.
 2. Enter a short description of what you want to do in the instructions box. For example: “Find a product, add it to the basket, and open the basket.”
-3. Select **Generate** and wait for the workflow to appear.
+3. Select **Generate** and wait for the workflow to open in the editor. A success message appears there; review or adjust the workflow before running it.
 
 Start with a simple task. You can add more steps or adjust the workflow afterward. AI features require an AI service to be configured in **Settings**.
 
@@ -1122,7 +1122,7 @@ These settings power the extension's AI helper features. Workflow AI steps can a
 
 ## Global Variables
 
-Use this tab to save values you reuse in workflows, such as API keys, webhook addresses, and document IDs. You can add, edit, or delete saved values. Deleting a value asks you to confirm before it is removed. Values are hidden when displayed to help protect them from being seen on screen.
+Use this tab to save values you reuse in workflows, such as API keys, webhook addresses, and document IDs. You can add, edit, or delete saved values. Deleting a value asks you to confirm before it is removed. Values are hidden when displayed to help protect them from being seen on screen. They are stored in Chrome's local extension storage and are not an encrypted password vault, so avoid saving credentials you do not need.
 
 <img src="../img/Settings Global.png" alt="Settings - Global Variables" />
 

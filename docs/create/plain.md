@@ -47,7 +47,7 @@ Choose a sample from the list, then select **Use Sample**. The workflow opens so
 
 1. Open the webpage where you want the workflow to run.
 2. Enter a short description of what you want to do in the instructions box. For example: “Find a product, add it to the basket, and open the basket.”
-3. Select **Generate** and wait for the workflow to appear.
+3. Select **Generate** and wait for the workflow to open in the editor. A success message appears there; review or adjust the workflow before running it.
 
 Start with a simple task. You can add more steps or adjust the workflow afterward. AI features require an AI service to be configured in **Settings**.
 
